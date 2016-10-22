@@ -28,6 +28,10 @@ Anyone who's ever played NeoQuest knows how important it is to know what you're 
 
 [Features, Screenshots, Guides, etc...](https://github.com/bajuwa/TampermonkeyScripts/wiki/Progress-Tracker)
 
+#### Battle Animator - Coming Soon...
+
+#### NPC Dialogue Revamp - Coming Soon...
+
 ## Miscellaneous
 Here's a series of small scripts that don't necessarily belong anywhere, but do achieve small successes.
 
