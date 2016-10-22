@@ -1,5 +1,5 @@
 # Neopets Tampermonkey Scripts
-A collection of individual JS Scripts to be imported to Tampermonkey to improve the experience on Neopets.  Below is a brief description of each, along with links to their guides and documentation if they are large enough to warrant it.  Not that they will be organized roughly in the same folder hierarchy as the headings suggest.
+A collection of individual JS Scripts to be imported to Tampermonkey to improve the experience on Neopets.  Below is a brief description of each, along with links to their guides and documentation if they are large enough to warrant it.  Each script is organized roughly in the same folder hierarchy as the headings suggest.
 
 ## Gallery
 
