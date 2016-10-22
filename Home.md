@@ -8,7 +8,7 @@ This one script packs in quite a few features that help you overcome many of the
 
 [Features, Screenshots, Guides, etc...](https://github.com/bajuwa/TampermonkeyScripts/wiki/Gallery-Organizer)
 
-## Let's Make NeoQuest Great Again!
+## Make NeoQuest Great Again!
 This lovely suite of scripts will help you overcome some of the feelings of hatred that you have for NeoQuest by revamping how it looks and plays!  If you are using the main script it is pretty much required that you use a suite of other scripts to make it playable (you'll see why when you read/see the script).  However, the secondary scripts can be used individually without issue.
 
 #### Map Extender
