@@ -44,7 +44,7 @@ The submit button is moved to the top right corner of the page and will stay the
 
 [[ images/SubmitButton.png ]]
 
-#### Cateogry Summary (v0.1)
+#### Category Summary (v0.1)
 The top left of any categorization page will contain a small summary of what categories are currently visible and how many items belong to each one.  This is most useful on a 'view all' page.
 
 [[ images/CategorySummary.png ]]
