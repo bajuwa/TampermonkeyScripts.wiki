@@ -6,6 +6,8 @@ A collection of individual JS Scripts to be imported to Tampermonkey to improve 
 #### Organizer
 This one script packs in quite a few features that help you overcome many of the current ranking related bugs, as well as throwing in a couple nice improvements.  First and foremost is drag and drop ranking!  When paired with automatically reranking all items to normal counting numbers (no decimals, no duplicates, no gaps) this makes ranking an absolute breeze.  Upcoming versions also include swapping instead of reordering, visual cues when dragging (swap vs reorder), as well as bulk moves!
 
+[Features, Screenshots, Guides, etc...](https://github.com/bajuwa/TampermonkeyScripts/wiki/Gallery-Organizer)
+
 ## Let's Make NeoQuest Great Again!
 This lovely suite of scripts will help you overcome some of the feelings of hatred that you have for NeoQuest by revamping how it looks and plays!  If you are using the main script it is pretty much required that you use a suite of other scripts to make it playable (you'll see why when you read/see the script).  However, the secondary scripts can be used individually without issue.
 
