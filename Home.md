@@ -16,11 +16,17 @@ This is the core piece of code that will completely revamp the NeoQuest experien
 Required scripts: NeoQuest/BGBlackout (this will help cover up all the things behind the map while it loads), NeoQuest/Hotkeys (you won't be able to see the navigation buttons, let alone click them)
 Nice-to-Have scripts: Miscellaneous/EventRelocator, Miscellaneous/SSHAlert.
 
+[Features, Screenshots, Guides, etc...](https://github.com/bajuwa/TampermonkeyScripts/wiki/Map-Extender)
+
 #### Hotkeys
 Every gamer likes hotkeys, and they make the NeoQuest gameplay much more bearable.  Use your keyboard to move your character, perform actions in battle, activate conversations or portals, etc.  Since the script is so small, you can even modify it yourself to get the hotkey configuration that's best for you.
 
+[Features, Screenshots, Guides, etc...](https://github.com/bajuwa/TampermonkeyScripts/wiki/Hotkeys)
+
 #### Progress Tracker
 Anyone who's ever played NeoQuest knows how important it is to know what you're doing and what you need to do next.  Now you no longer have to be so dependant upon guides with the NeoQuest Progress Tracker!  Keep a checklist of the things you've done, the items you still need, and what you need to do next without even having to leave your game or bring up your guide.
+
+[Features, Screenshots, Guides, etc...](https://github.com/bajuwa/TampermonkeyScripts/wiki/Progress-Tracker)
 
 ## Miscellaneous
 Here's a series of small scripts that don't necessarily belong anywhere, but do achieve small successes.
