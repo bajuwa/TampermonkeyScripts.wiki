@@ -1,16 +1,10 @@
 # Neopets Tampermonkey Scripts
-A collection of individual JS Scripts to be imported to Tampermonkey to improve the experience on Neopets.
+A collection of individual JS Scripts to be imported to Tampermonkey to improve the experience on Neopets.  Below is a brief description of each, along with links to their guides and documentation if they are large enough to warrant it.  Not that they will be organized roughly in the same folder hierarchy as the headings suggest.
 
-## Gallery Organizer
+## Gallery
 
-#### Auto-Rerank
-When loading any ranking page it will automatically apply fresh ranks to each item (no more duplicates, decimals, or missing numbers)
-#### Drag'n'Drop
-Drag any item to a new location and it will automatically be reranked (both by value and visually)
-#### Always-Available Submit Button
-The submit button is moved to the top right corner of the page and will stay there even as you scroll
-#### Cateogry Summary
-The top left of the page will contain a small summary of what categories are currently visible and how many items belong to each one.
+#### Organizer
+This one script packs in quite a few features that help you overcome many of the current ranking related bugs, as well as throwing in a couple nice improvements.  First and foremost is drag and drop ranking!  When paired with automatically reranking all items to normal counting numbers (no decimals, no duplicates, no gaps) this makes ranking an absolute breeze.  Upcoming versions also include swapping instead of reordering, visual cues when dragging (swap vs reorder), as well as bulk moves!
 
 ## Let's Make NeoQuest Great Again!
 This lovely suite of scripts will help you overcome some of the feelings of hatred that you have for NeoQuest by revamping how it looks and plays!  If you are using the main script it is pretty much required that you use a suite of other scripts to make it playable (you'll see why when you read/see the script).  However, the secondary scripts can be used individually without issue.
