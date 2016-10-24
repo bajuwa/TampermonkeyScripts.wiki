@@ -1,11 +1,11 @@
 #### Auto-Rerank (v0.1)
 When loading any ranking page it will automatically apply fresh ranks to each item (no more duplicates, decimals, or missing numbers)
 
-| Before | 
+| Before: Gaps and Duplications in Ranks | 
 | ------------- | 
 | [[ images/RerankBefore.png ]]  |
 
-| After |
+| After: Pretty "In-Order" Ranks |
 | ------------- |
 |  [[ images/RerankAfter.png ]] |
 
