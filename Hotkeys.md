@@ -1,6 +1,3 @@
-## Warning!
-If you're using this script in conjunction with the Map Extender, be warned that spamming or holding hotkeys will cause the map out of sync and require reconfiguration.  More information on this and how to resolve it, visit the [Map Extender Guide: Misaligned States](https://github.com/bajuwa/TampermonkeyScripts/wiki/Map-Extender#warning-misaligned-states)
-
 ## Default Key Mappings
 The below mappings are the default mappings that come with the initial script.  However, you may change these keys and effects however you like, so long as you are comfortable with the script.  Don't worry, though, as this script is relatively small and can more easily be tampered with than other scripts.
 
