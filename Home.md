@@ -42,4 +42,4 @@ This little script takes the event notifications (neomail, trades, gifts, etc) a
 If you've got any full screen scripts running (*cough* NeoQuest Extended Map *cough*) then this is very useful to let you know if you've got a random event.
 
 #### Shop Values
-If you're on one of you shop stock pages, have a look underneath your shopkeeper to find a new line that will tell you how many neopoints you have your current stock priced at.  Note that this will only sum the prices of the current page;  It will not sum any prices that are not currently displayed.  It will also not include prices that you have changed and not yet submitted.
+If you're on one of your shop stock pages, have a look underneath your shopkeeper to find a new line that will tell you how many neopoints you have your current stock priced at.  Note that this will only sum the prices of the current page;  It will not sum any prices that are not currently displayed.  It will also not include prices that you have changed and not yet submitted.
