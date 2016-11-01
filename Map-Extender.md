@@ -18,11 +18,11 @@ While Map Extender is an awesome expansion to NeoQuest, there is a bit of extra 
 
 | ...in your Tampermonkey dashboard go to the Utilities tab |
 | --- |
-| [[ images/TamperMonkeyUtilities.png ]] |
+| [[ images/TamperMonkeyUtilities.PNG ]] |
 
 | Check both the "Include Script Storage" and "Include Tampermonkey Settings" checkboxes, then "Import from Zip". |
 | --- |
-| [[ images/TamperMonkeyImportZip.png ]] |
+| [[ images/TamperMonkeyImportZip.PNG ]] |
 
 | Make sure to finish the import by confirming the overwrite (if any)! |
 | --- |
