@@ -14,7 +14,22 @@ Basically NeoQuest Map Extender has recorded every map tile in NeoQuest and save
 ### How to Install 
 
 #### Needs more than just the script!
-While Map Extender is an awesome expansion to NeoQuest, there is a bit of extra work involved in installing it. You will notice in the git repository that there are actually two zip files, MapExtender.zip and NeoQuest-FullInstall.zip (MapExtender only contains MapExtender, while FullInstall contains the other NeoQuest scripts as well - highly recommended!).  These contain a storage.json file that is **extremely important** as it literally contains all of the map information for Map Extender!  To install either of them, in your Tampermonkey dashboard go to the Utilities tab, check both the "Include Script Storage" and "Include Tampermonkey Settings" checkboxes, then "Import from Zip".  If you do not install the script this way then you will be **not be able to use Map Extender**.
+While Map Extender is an awesome expansion to NeoQuest, there is a bit of extra work involved in installing it. You will notice in the git repository that there are actually two zip files, MapExtender.zip and NeoQuest-FullInstall.zip (MapExtender only contains MapExtender, while FullInstall contains the other NeoQuest scripts as well - highly recommended!).  These contain a storage.json file that is **extremely important** as it literally contains all of the map information for Map Extender!  To install either of them...
+
+| ...in your Tampermonkey dashboard go to the Utilities tab |
+| --- |
+| [[ images/TamperMonkeyUtilities.png ]] |
+
+| Check both the "Include Script Storage" and "Include Tampermonkey Settings" checkboxes, then "Import from Zip". |
+| --- |
+| [[ images/TamperMonkeyImportZip.png ]] |
+
+| Make sure to finish the import by confirming the overwrite (if any)! |
+| --- |
+| [[ images/TamperMonkeyConfirmImport.png ]] |
+
+
+If you do not install the script this way then you will be **not be able to use Map Extender**.
 
 #### Additional Scripts
 Since Map Extender takes up the entire browser screen you will be cut off from much of what you usually see throughout the Neopets website.  It's because of this that the NeoQuest Map Extender actually comes as part of a suite of other scripts.  In order to get the bare minimum out of Map Extender, make sure you also install BG Blackout and [Hotkeys](https://github.com/bajuwa/TampermonkeyScripts/wiki/Hotkeys) scripts.  If you want an even better experience make sure to check out the [Progress Tracker](https://github.com/bajuwa/TampermonkeyScripts/wiki/Progress-Tracker) too.  Since Map Extender turns NeoQuest in to a full screen game, you may also want the [SHH Alert](https://github.com/bajuwa/TampermonkeyScripts/wiki#shh-alert) and [Event Relocator](https://github.com/bajuwa/TampermonkeyScripts/wiki#event-relocator) scripts as well so you don't miss out.  And finally, in the future you could be seeing additional scripts such as Battle Animator and NPC Dialogue Revamp, so stay tuned!
