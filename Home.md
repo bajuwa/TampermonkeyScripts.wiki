@@ -46,14 +46,14 @@ If you're on one of your shop stock pages, have a look underneath your shopkeepe
 
 ## SWISS ("**S**ee **W**hat **I** **S**ee" **S**erver) 
 
-This funky set of scripts are all based on one fundamental concept "See What I See".  How does it work?  Everyone who runs the same script will effectively be sharing real time information with each other so that we can all be up to date on the latest changes. Don't worry, none of this is automated,  no personal information is shared, and everything accomplished by these scripts would also bd completely possible by boards and communities alone had we the dedicated members it would require :) 
-For those that are curious about the implementations (or skeptical of their legitimacy) here's the basics of how each script works:
+This funky set of scripts are all based on one fundamental concept: "See What I See".  How does it work?  Everyone who runs the same script will effectively be sharing real time information with each other so that we can all be up to date on the latest changes. Don't worry, none of this is automated,  no personal information is shared, and everything accomplished by these scripts would also be completely possible by boards and communities alone had we the dedicated members it would require :) 
+For those that are curious about the implementations (or sceptical of their legitimacy) here's the basics of how each script works:
 
 1. User loads a page specific to that scripts purpose (Example: loads result of buried treasure selection) 
 
-2. Script looks at the result (same result that the user sees) and send anonymous data to the SWISS Central Server. Example data: Tile X-Y contained a boobs prize at date time Z
+2. Script looks at the result (same result that the user sees) and send anonymous data to the SWISS Central Server. Example data: Tile X-Y contained a boobie prize at date time Z
 
-3. Another user loads a similar page (Example: buried treasure before selecting an option) and anonymous group data is display (example: these spaces in this area have been successful recently!) 
+3. Another user loads a similar page (Example: buried treasure before selecting an option) and anonymous group data is displayed (example: these spaces over here have been successful recently!) 
 
 4. Repeat... 
 
