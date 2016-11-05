@@ -11,7 +11,7 @@ In order to properly work on this, I'll need gifs for...
 |Healing/Potion||
 |Fleeing||
 
-| Inter-opponent Actions | Gif URL |
+| Interactions | Gif URL |
 |---|---|
 |Shield||
 |Fireball||
