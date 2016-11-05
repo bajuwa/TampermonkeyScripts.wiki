@@ -32,6 +32,8 @@ Anyone who's ever played NeoQuest knows how important it is to know what you're 
 
 #### NPC Dialogue Revamp - Coming Soon...
 
+#### Skill Goal Reminder - Coming Soon...
+
 ## Miscellaneous
 Here's a series of small scripts that don't necessarily belong anywhere, but do achieve small successes.
 
