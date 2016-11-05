@@ -43,3 +43,17 @@ If you've got any full screen scripts running (*cough* NeoQuest Extended Map *co
 
 #### Shop Values
 If you're on one of your shop stock pages, have a look underneath your shopkeeper to find a new line that will tell you how many neopoints you have your current stock priced at.  Note that this will only sum the prices of the current page;  It will not sum any prices that are not currently displayed.  It will also not include prices that you have changed and not yet submitted.
+
+## SWISS (See What I See Server) 
+
+This funky set of scripts are all based on one fundamental concept "See What I See".  How does it work?  Everyone who runs the same script will effectively be sharing real time information with each other so that we can all be up to date on the latest changes. Don't worry, none of this is automated,  no personal information is shared, and everything accomplished by these scripts is completely possible by boards and communities alone :) 
+For those that are curious about the implementations (or skeptical of their legitimacy) here's the basics of how each script works:
+1. User loads a page specific to that scripts purpose (Example: loads result of buried treasure selection) 
+2. Script looks at the result (same result that the user sees) and send anonymous data to the SWISS Central Server. Example data: Tile X-Y contained a boobs prize at date time Z
+3. Another user loads a similar page (Example: buried treasure before selecting an option) and anonymous group data is display (example: these spaces in this area have been successful recently!) 
+4. Repeat... 
+
+#### SWI Detector coming soon.... 
+#### Buried Treasure Tracker coming soon.... 
+#### Plushie Tycoon's Personal Mr. Clippy coming soon.... 
+#### Stock Market Monitor coming soon.... 
