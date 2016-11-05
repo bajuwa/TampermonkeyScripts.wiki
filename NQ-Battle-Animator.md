@@ -10,3 +10,11 @@ In order to properly work on this, I'll need gifs for...
 |Casting||
 |Healing/Potion||
 |Fleeing||
+
+| Inter-opponent Actions | Gif URL |
+|---|---|
+|Shield||
+|Fireball||
+|Ice||
+|Shockwave||
+|Lifesteal||
